@@ -76,5 +76,4 @@ git tag vX.Y.Z + GitHub Release with rendered changelog
 
 ## License
 
-Dual-licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE) at
-your option.
+Licensed under [MITNC-1.0](LICENSE), `LicenseRef-MITNC-1.0`.
